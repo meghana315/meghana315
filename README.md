@@ -57,7 +57,7 @@ I'm a **Computer Science and Engineering (AI & ML) graduate** from Vardhaman Col
 ## 💼 Experience
 
 ### Pratt & Whitney (RTX) — AI/ML Intern
-*Hyderabad, India | March 2026 – Present*
+*Hyderabad, India | March 2026 – November 2026*
 
 - Develop workflow automation applications using Microsoft Power Apps and Power Automate.
 - Build interactive Power BI dashboards and data visualizations for business reporting and operational insights.
