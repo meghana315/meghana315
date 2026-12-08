@@ -17,7 +17,7 @@
 
 I'm a **Computer Science and Engineering (AI & ML) graduate** from Vardhaman College of Engineering, Hyderabad, with a CGPA of **8.7/10**.
 
-- 💼 Currently working as an **AI/ML Intern at Pratt & Whitney (RTX)**.
+- 💼 Completed an 8-month AI/ML Internship at Pratt & Whitney (RTX).**.
 - 💻 Previously worked as a **Full-Stack Development Intern at Infosys**.
 - 🔬 Published an ML research paper at **IEEE ICERECT 2025**.
 - 🤖 Interested in **software development, machine learning, NLP, and generative AI**.
